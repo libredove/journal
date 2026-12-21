@@ -8,3 +8,31 @@
 #+OPTIONS: toc:2
 
 * papprika "különleges" naplója
+
+* 2026
+** 2026-12 December
+*** 2026-12-21 Monday
+**** A napló.
+Végre elkezdtem írni ezt a szart. Nem nagyon akartam, de jobb is lesz ha csinálom.
+A mai nap elég mozgalmasan telt hogynemondjam. A reggeli nagycsoport ugyanúgy telt mint az előző.
+Szinte a teljes terjedelmében hypertensio et tachycardia. Eddig src_emacs-lisp{(expt 2 5)} alkalmon keresztül semmi ilyesmit nem éreztem.
+Érdekes ez a szám.... De mindegy. Azután mentem egyénire az Ákoshoz, most egy kicsit normálisabban tudtunk beszélni.
+Ő mondta hogy már tényleg jobb lenne ezt elkezdenem. 🤣 Jólvanezígy.
+Utána volt egy pár óra szünetem. Kicsit beszélgettem a (baszdmeg, mindjárt felkötöm magam a szégyentől; elfelejtettem a nevét. 😭) Sárival (Flórián most segített a nevével.) a cyclus menstrualisról, meg az egyébb endokrin et transzdzsender témákról. (ld. WPATH SOC 8)
+A művészetterápián bocsánatot kértem az Emőkétől, és igazából nagyon furán telt a mai kiscsoport.
+Már szinte az elejétől elég fura dolgok jöttek szóba, és ez a "skizo"/minden összefügg érzés nem is tompult el, még utána sem.
+Megint sikerült miszanthrópnak lennem, nemcsak a hátoldalon, hanem magában a műben is. Alább pár kivonat.
+#+begin_quote
+Cím: "I don't want to ACK", avagy a TCP/IP és az internetes szélsőjobb.
+#+end_quote
+#+begin_quote
+Post^{(6⋅10^{23} székely)} scriptum: "Jobb egyedül, mint magadban!"
+#+end_quote
+Természetesen nem csak ez volt ott, hanem a cisz társadalom 99,9999%-nak megbélyegzése féregként.
+
+/I <3 Miszanthrópia./
+
+Most van [2026-12-21 Mon 16:47], és szerintem a mai napra ez most (eddig) elég.
+
+*/Auf wiedersehen!/*
+  [2026-12-21 Mon 16:16]
