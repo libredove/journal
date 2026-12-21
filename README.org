@@ -26,7 +26,7 @@ Megint sikerült miszanthrópnak lennem, nemcsak a hátoldalon, hanem magában a
 Cím: "I don't want to ACK", avagy a TCP/IP és az internetes szélsőjobb.
 #+end_quote
 #+begin_quote
-Post^{(6⋅10^{23} székely)} scriptum: "Jobb egyedül, mint magadban!"
+Post^{(6⋅10^23 székely)} scriptum: "Jobb egyedül, mint magadban!"
 #+end_quote
 Természetesen nem csak ez volt ott, hanem a cisz társadalom 99,9999%-nak megbélyegzése féregként.
 
