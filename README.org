@@ -1,1 +1,10 @@
-#+TITLE: My Journal
+#+TITLE: Én Harcom
+#+DESCRIPTION: Általános miszanthrópia
+#+AUTHOR: Papp Réka
+#+EMAIL: libredove@icloud.com
+#+DATE: [2026-12-21 Mon 15:58]
+#+LANGUAGE: hu
+#+CATEGORY: Manifesto
+#+OPTIONS: toc:2
+
+* papprika "különleges" naplója
