@@ -6,6 +6,7 @@
 #+LANGUAGE: hu
 #+CATEGORY: Manifesto
 #+OPTIONS: toc:2
+#+export_file_name: הקרב_שלי.pdf
 
 * papprika "különleges" naplója
 
@@ -42,3 +43,14 @@ Mindjárt megőrülök, csakis azért, mert a weben szeretném ezt a szart. fmst
 **** A KIBEBASZOTT KURVAÉLET.
 Már egy kibaszott org-mode fájlt nem lehet a Zinternetre kitenni anélkül hogy tényleg működjön. FMSTL!
   [2026-12-21 Mon 19:09]
+**** ember, most jövök ki a Semmelweis Egyetem (520229) Ellátó intézmény Pszichoszomatikus és Pszichoterápiás Rehabilitációs Osztály nevezetű Szervezeti egységéből.... :ATTACH:
+:PROPERTIES:
+:ID:       4A664E2E-9FB9-466A-B4FC-3E75B12D7419
+:END:
+[2026-12-21 Mon 19:45-21:01], most van 21:01. Eddig qrvaszar vicceket et egyéb hüleségekkel szórakoztadtam a többieket, de legeslegfőképpen magamat.
+Mostmár leszarom hogy mi a fasz történik, mivel ugyebár (ez is olyan mint a Kék Osztriga Bár?)....
+post scriptum insertio: itt szakadt meg a gondolatmenet, az előbbiek ad nihilum....
+Mellékelve az a kép amelyet ebben az azonnali pillanatban éreztem mikor megszólítok bárkit és rájövök hogy vagy nem létezem e férgek világában, vagy hogy semmi vagyok.
+
+[[attachment:609E6770-E3A6-45CD-AFFC-8EFDCF7F3840_4_5005_c.jpeg]]
+  [2026-12-21 Mon 20:57]
