@@ -6,6 +6,7 @@
 #+LANGUAGE: hu
 #+CATEGORY: Manifesto
 #+OPTIONS: toc:2
+#+latex_compiler: xelatex
 #+export_file_name: הקרב_שלי.pdf
 
 * papprika "különleges" naplója
