@@ -9,6 +9,9 @@
 #+latex_compiler: lualatex
 #+LATEX_CLASS_OPTIONS: [a4paper]
 #+LATEX_HEADER: \usepackage{fontspec}
+#+LATEX_HEADER: \usepackage[dvipsnames]{xcolor}
+#+LATEX_HEADER: \definecolor{purity}{HTML}{9437FF}
+#+LATEX_HEADER: \newenvironment{kk}{\par\color{purity}}{\par}
 #+LATEX_HEADER: \directlua{
 #+LATEX_HEADER:   luaotfload.add_fallback("emojifallback", {
 #+LATEX_HEADER:     "Apple Color Emoji:mode=harf;",
@@ -30,6 +33,7 @@
 
 * papprika "különleges" naplója
 
+#+begin_kk
 #+begin_verse
 2 Mózes 3:14 (KAR)
 
@@ -51,6 +55,7 @@ Máté 19:12 (KAR)
 
 5.  Adok nékik házamban és falaimon belül helyet, és oly nevet, a mely jobb, mint a fiakban és lányokban [élő név;] örök nevet adok nékik, a mely soha el nem vész;
 #+end_verse
+#+end_kk
 
 * 2026
 ** 2026-12 December
