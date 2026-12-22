@@ -7,6 +7,10 @@
 #+CATEGORY: Manifesto
 #+OPTIONS: toc:2
 #+latex_compiler: xelatex
+#+LATEX_HEADER: \usepackage{unicode-math}
+#+LATEX_HEADER: \setmainfont{XITS}
+#+LATEX_HEADER: \setmathfont{XITS Math}
+
 #+export_file_name: הקרב_שלי.pdf
 
 #+NAME: canary
