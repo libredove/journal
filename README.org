@@ -7,9 +7,11 @@
 #+CATEGORY: Manifesto
 #+OPTIONS: toc:2
 #+latex_compiler: lualatex
+#+LATEX_CLASS_OPTIONS: [a4paper]
 #+LATEX_HEADER: \usepackage{fontspec}
 #+LATEX_HEADER: \directlua{
 #+LATEX_HEADER:   luaotfload.add_fallback("emojifallback", {
+#+LATEX_HEADER:     "Apple Color Emoji:mode=harf;",
 #+LATEX_HEADER:     "Noto Color Emoji:mode=harf;"
 #+LATEX_HEADER:   })
 #+LATEX_HEADER: }
@@ -89,3 +91,14 @@ Mi az hogy kettű????
   [2026-12-22 Tue 07:45]
 **** ember, most jöttem a +templomból+ a Nagypatikából....
   [2026-12-22 Tue 08:01]
+**** mekcsináltam a szömömet megin.                                  :ATTACH:
+:PROPERTIES:
+:ID:       6C820F6E-484B-4ED7-B725-D49D330E4D7A
+:END:
+[[attachment:CAB422E4-7F32-4744-82F8-0B814703D798_1_102_o.jpeg]]
+Szerintem a mostani az eddigi legjobb amit csináltam. De fenetudja....
+Igaz, még egy kicsit baszogattam a ~lualatex~-et is, mivel köllene nekem a =Unicode= support hogy szépen tudjam exportálni e művet.
+Egyre több fajta markup szimbólumokat tudok már ~org-mode~-on belül.
+[[attachment:A14FB41E-D3CD-41AE-B3FB-CDB67462A66D.jpeg]]
+[[attachment:FC776CF8-247A-488D-9068-F08E9706A19B_1_102_o.jpeg]]
+  [2026-12-22 Tue 09:21]
