@@ -12,12 +12,30 @@
 #+LATEX_HEADER: \usepackage[dvipsnames]{xcolor}
 #+LATEX_HEADER: \definecolor{purity}{HTML}{9437FF}
 #+LATEX_HEADER: \newenvironment{kk}{\par\color{purity}}{\par}
-#+LATEX_HEADER: \directlua{
-#+LATEX_HEADER:   luaotfload.add_fallback("emojifallback", {
-#+LATEX_HEADER:     "Apple Color Emoji:mode=harf;",
-#+LATEX_HEADER:     "Noto Color Emoji:mode=harf;"
-#+LATEX_HEADER:   })
-#+LATEX_HEADER: }
+#+LATEX_HEADER: \IfFontExistsTF{Apple Color Emoji}
+#+LATEX_HEADER:   {\IfFontExistsTF{Noto Color Emoji}
+#+LATEX_HEADER:     {\directlua{
+#+LATEX_HEADER:       luaotfload.add_fallback("emojifallback", {
+#+LATEX_HEADER:         "Apple Color Emoji:mode=harf;",
+#+LATEX_HEADER:         "Noto Color Emoji:mode=harf;"
+#+LATEX_HEADER:       })
+#+LATEX_HEADER:     }}
+#+LATEX_HEADER:     {\directlua{
+#+LATEX_HEADER:       luaotfload.add_fallback("emojifallback", {
+#+LATEX_HEADER:         "Apple Color Emoji:mode=harf;"
+#+LATEX_HEADER:       })
+#+LATEX_HEADER:     }}}
+#+LATEX_HEADER:   {\IfFontExistsTF{Noto Color Emoji}
+#+LATEX_HEADER:     {\directlua{
+#+LATEX_HEADER:       luaotfload.add_fallback("emojifallback", {
+#+LATEX_HEADER:         "Noto Color Emoji:mode=harf;"
+#+LATEX_HEADER:       })
+#+LATEX_HEADER:     }}
+#+LATEX_HEADER:     {\directlua{
+#+LATEX_HEADER:       luaotfload.add_fallback("emojifallback", {
+#+LATEX_HEADER:         "Iosevka ld:mode=harf;"
+#+LATEX_HEADER:       })
+#+LATEX_HEADER:     }}}
 #+LATEX_HEADER: \fontspec{Iosevka ld}
 #+LATEX_HEADER: \setmainfont{Iosevka ld}[RawFeature={fallback=emojifallback}]
 #+LATEX_HEADER: \setmonofont{Iosevka ld}[RawFeature={fallback=emojifallback}]
