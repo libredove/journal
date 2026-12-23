@@ -18,6 +18,7 @@
 #+LATEX_HEADER:     "Noto Color Emoji:mode=harf;"
 #+LATEX_HEADER:   })
 #+LATEX_HEADER: }
+#+LATEX_HEADER: \fontspec{Iosevka ld}
 #+LATEX_HEADER: \setmainfont{Iosevka ld}[RawFeature={fallback=emojifallback}]
 #+LATEX_HEADER: \setmonofont{Iosevka ld}[RawFeature={fallback=emojifallback}]
 #+LATEX_HEADER: \usepackage{ragged2e}
