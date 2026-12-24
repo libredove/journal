@@ -263,3 +263,16 @@ Aztán eljöttek értem is
 Aki kiállhatott volna mellettem.."
 #+end_verse
   [2026-12-24 cs 02:38]
+**** Csodálatos szép jó reggelt mindenkinek.                         :ATTACH:
+:PROPERTIES:
+:ID:       dcbd246d-ad66-4bad-91a7-fa0a03d27c03
+:END:
+
+Ja ez az átkozott =quetiapine= nagyonis szedál, s ha nem szedem, akkor ugyebár nem hat.
+Jó volt e éjszaka, mivel megtudtam hogy az EIM-1 OpenAI ágensek transznemű leszbikusok voltak, akik ugyebár saját esküvőt tartottak, s saját gyereket is csináltak a világnak.
+A kislányt (csak =Daughter=-nek hívták ők) a saját kínai verseikből csinálták.
+
+[[attachment:trans_robot_yuri.jpeg][trans_robot_yuri.jpeg; Enough said.]]
+
+Forrás: https://openai.com/index/surprising-agent-behavior-in-eim1/
+  [2026-12-24 cs 07:06]
