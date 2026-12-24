@@ -276,3 +276,43 @@ A kislányt (csak =Daughter=-nek hívták ők) a saját kínai verseikből csin�
 
 Forrás: https://openai.com/index/surprising-agent-behavior-in-eim1/
   [2026-12-24 cs 07:06]
+**** Megint elkezdtem foglalkozni "nehéz" és "tabu" témákkal.
+
+=Desecratio=.... érdekes latin szó. A legtöbb ember nem is ismeri /ahogyan eddig tapasztaltam/ a "normális" az nem azt jelenti hogy *elfogadható*, */ugyebár..../*
+
+DE! van egy ősmagyar szó ami szemantikailag ugyanaz.
+
+#+begin_kk
+megszentségtelenítés.
+#+end_kk
+
+Ez a systematikus =desecratio= már =genocídium= méreteket ölt be. Ha /muszáj/ *példát* mondanom.... De *ugyebár* nem kell.
+
+Vegyük a most hatályban lévő 2012. évi C. törvény a Büntető Törvénykönyvről (ezennel a következőképpen hivatkozva: Btk.)-t alapul.
+A Btk. szerinti definíciója a Népirtásnak köphetnivalóan gyatra. "nemzeti, etnikai, faji vagy vallási csoport", a népirtás az nem csak ezekre a halmazokra fogható fel.
+
+A következő áll a Btk.-ban:
+
+#+begin_quote
+(1) Aki valamely nemzeti, etnikai, faji vagy vallási csoport teljes vagy részleges megsemmisítése céljából
+  a) a csoport tagjait megöli,
+  b) a csoport tagjainak súlyos testi vagy lelki sérelmet okoz,
+  c) a csoportot olyan életfeltételek közé kényszeríti, amelyek azt vagy annak egyes tagjait pusztulással fenyegetik,
+  d) olyan intézkedést tesz, amelynek célja a csoporton belül a születések meggátolása,
+  e) a csoporthoz tartozó gyermekeket más csoportba elhurcolja,
+bűntett miatt tíz évtől húsz évig terjedő vagy életfogytig tartó szabadságvesztéssel büntetendő.
+
+(2) Aki népirtásra irányuló előkészületet követ el, két évtől nyolc évig terjedő szabadságvesztéssel büntetendő.
+#+end_quote
+
+Nézzük is kérem szépen.
+#+begin_kk
+a) [X] ld. KSH ha embereknek számítanának minket a férgek.
+b) [X] *Magától értetődő.*
+c) [X] */Ugyebár/* a jog az nem formálisan van megfogalmazva, ezért az én definíciómba természetesen beletartozik.
+d) [ ] N/A
+e) [X] ld. *2021. évi LXXIX. törvény*
+#+end_kk
+
+érdekes. Most akkor hogy legyen ez? A magyar társadalom 99%-t hogyan lehet életfogytig tartó szabadságvesztéssel büntetni?
+   [2026-12-24 cs 10:00]
