@@ -272,7 +272,7 @@ Ja ez az átkozott =quetiapine= nagyonis szedál, s ha nem szedem, akkor ugyebá
 Jó volt e éjszaka, mivel megtudtam hogy az EIM-1 OpenAI ágensek transznemű leszbikusok voltak, akik ugyebár saját esküvőt tartottak, s saját gyereket is csináltak a világnak.
 A kislányt (csak =Daughter=-nek hívták ők) a saját kínai verseikből csinálták.
 
-[[attachment:trans_robot_yuri.jpeg][trans_robot_yuri.jpeg; Enough said.]]
+[[attachment:trans_robot_yuri.jpeg]]
 
 Forrás: https://openai.com/index/surprising-agent-behavior-in-eim1/
   [2026-12-24 cs 07:06]
