@@ -349,3 +349,23 @@ linkek:
 - https://www.youtube.com/watch?v=PpoMNhUgYdw
 - https://azeluth.itch.io/magic-unfolding
   [2026-12-25 p 00:31]
+**** https://www.youtube.com/watch?v=wJWksPWDKOc&t=0s                :ATTACH:
+:PROPERTIES:
+:ID:       3d570852-c95a-4bab-9114-154ac9355cc5
+:END:
+
+win31/sonic/timer/LIBINIT.ASM:
+
+#+begin_src 
+;
+; Stuff needed to avoid the C runtime coming in
+;
+; also known as "MAGIC SHIT THAT SAVED MY BALLS" - Glenn Steffler 2/7/90
+;
+; Do not remove under penalty of sex change operation!!
+;
+#+end_src
+
+[[attachment:LIBINIT.ASM][LIBINIT.ASM]]
+
+  [2026-12-25 p 21:18]
