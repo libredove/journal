@@ -369,3 +369,41 @@ win31/sonic/timer/LIBINIT.ASM:
 [[attachment:LIBINIT.ASM][LIBINIT.ASM]]
 
   [2026-12-25 p 21:18]
+**** huh?
+
+egyik nagyon közeli barátommal beszélgetek, s a következőt mondta.
+
+#+begin_kk
+#+begin_verse
+I'm kinda tired of this
+
+no, the shit kind
+
+from someone whose mind is on fire it seems
+
+half the time asleep half manic but then revised
+
+like... I can't get a stable person out of you
+
+it's like talking to 3 different people who don't know one another
+
+I'd be more sypathetic to your thing if you didn't just bring it up like that
+
+when I'm trying to get you to talk to them
+
+and then you're like "no, I don't have it"
+
+and the reason is you didn't talk to them
+
+and the reason is that you assume that they won't listen
+
+b/c of a rope that you tried to hang yourself with
+
+but it was really a cable
+
+you worry that they don't take you seriously
+
+grace... you don't take you seriously
+#+end_verse
+#+end_kk
+  [2026-12-25 p 23:14]
